@@ -1,8 +1,8 @@
 {
   "versionCode": 2,
   "versionName": "1.1",
-  "apkUrl": "https://github.com/USERNAME/streampulse-updates/releases/download/v1.1/streampulse-1.1.apk",
-  "sha256": "PASTE_64_CHAR_LOWERCASE_SHA256_HERE",
+  "apkUrl": "https://github.com/Redle-care/StreamPulse-Updates/releases/download/V1.1/app-debug.apk",
+  "sha256": "cecb3d6a9a8205455420f16ff945c47e593d04d87890073cd58aa856bdbb4e97",
   "changelog": "Bug fixes and improvements",
   "mandatory": false
 }
