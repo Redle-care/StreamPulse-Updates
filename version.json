@@ -2,7 +2,7 @@
   "versionCode": 2,
   "versionName": "1.1",
   "apkUrl": "https://github.com/Redle-care/StreamPulse-Updates/releases/download/V1.1/app-debug.apk",
-  "sha256": "cecb3d6a9a8205455420f16ff945c47e593d04d87890073cd58aa856bdbb4e97",
+  "sha256": "ea66eae1676b488b682def547087233b1b05d6b5925cc50a41681051c8d8da22",
   "changelog": "Bug fixes and improvements",
   "mandatory": false
 }
